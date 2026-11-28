@@ -1,0 +1,9 @@
+/node_modules/
+/dist/
+/release/
+*.sqlite*
+*.xlsx
+*.xlsm
+*.pdf
+!/docs/操作マニュアル.pdf
+/test/local/

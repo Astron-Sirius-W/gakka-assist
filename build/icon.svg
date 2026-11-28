@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Deep refined Japanese indigo-blue gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <!-- Subtle top glass sheen -->
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Card shadow -->
+    <filter id="cardShadow" x="-12%" y="-10%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#0B1942" flood-opacity="0.34"/>
+    </filter>
+
+    <!-- Subtle star glow -->
+    <filter id="starGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Gemini-inspired subtle star gradient (refined & restrained) -->
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+
+    <linearGradient id="accentBlock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer macOS-style squircle (with standard ~8% safe margin for Dock harmony) -->
+  <rect x="64" y="64" width="896" height="896" rx="204" fill="url(#bgGrad)"/>
+  <rect x="64" y="64" width="896" height="896" rx="204" fill="url(#sheen)"/>
+  <rect x="67" y="67" width="890" height="890" rx="201" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+
+  <!-- Main Timetable Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="196" y="220" width="632" height="584" rx="56" fill="#FFFFFF"/>
+
+    <!-- Top Calendar Header Strip -->
+    <path d="M252 220 H772 A56 56 0 0 1 828 276 V344 H196 V276 A56 56 0 0 1 252 220 Z" fill="#F1F5F9"/>
+    <line x1="196" y1="344" x2="828" y2="344" stroke="#E2E8F0" stroke-width="6"/>
+
+    <!-- Minimal header pills (Mon–Fri rhythm) -->
+    <rect x="252" y="268" width="92" height="28" rx="14" fill="#CBD5E1"/>
+    <rect x="372" y="268" width="92" height="28" rx="14" fill="#CBD5E1"/>
+    <rect x="492" y="268" width="92" height="28" rx="14" fill="#CBD5E1"/>
+    <rect x="612" y="268" width="160" height="28" rx="14" fill="#93C5FD"/>
+
+    <!-- Grid Content inside Timetable -->
+    <!-- Column 1: 2-koma continuous block (blue) -->
+    <rect x="248" y="388" width="164" height="236" rx="28" fill="#EFF6FF" stroke="#3B82F6" stroke-width="10"/>
+    <rect x="280" y="424" width="88" height="20" rx="10" fill="#2563EB"/>
+    <rect x="280" y="464" width="60" height="16" rx="8" fill="#93C5FD"/>
+
+    <!-- Column 1 bottom small block -->
+    <rect x="248" y="652" width="164" height="104" rx="26" fill="#F1F5F9"/>
+
+    <!-- Column 2: two 1-koma blocks -->
+    <rect x="436" y="388" width="152" height="106" rx="26" fill="#F1F5F9"/>
+    <rect x="436" y="518" width="152" height="106" rx="26" fill="#ECFDF5" stroke="#34D399" stroke-width="8"/>
+    <rect x="466" y="562" width="92" height="18" rx="9" fill="#10B981"/>
+    <rect x="436" y="652" width="152" height="104" rx="26" fill="#F1F5F9"/>
+
+    <!-- Column 3: Top-Right SECRET GEMINI FOUR-POINT STAR TILE! -->
+    <rect x="612" y="388" width="164" height="236" rx="28" fill="url(#accentBlock)"/>
+    <!-- Subtle four-point star (restrained, elegant, unmistakable to us) -->
+    <path d="M694 434
+             C698 476 710 494 752 506
+             C710 518 698 536 694 578
+             C690 536 678 518 636 506
+             C678 494 690 476 694 434 Z"
+          fill="url(#starGrad)" filter="url(#starGlow)"/>
+    <!-- Tiny companion star dot (subtle twin motif) -->
+    <path d="M742 444
+             C743.5 454 746.5 458 756 461
+             C746.5 464 743.5 468 742 478
+             C740.5 468 737.5 464 728 461
+             C737.5 458 740.5 454 742 444 Z"
+          fill="#E0F2FE" opacity="0.92"/>
+
+    <!-- Column 3 bottom small block -->
+    <rect x="612" y="652" width="164" height="104" rx="26" fill="#EFF6FF"/>
+    <rect x="646" y="695" width="96" height="18" rx="9" fill="#93C5FD"/>
+  </g>
+</svg>

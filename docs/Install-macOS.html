@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汎用学科運営支援システム — macOS 初回起動</title>
+<style>
+  :root {font:16px "Hiragino Sans","Yu Gothic UI",sans-serif;color:#172d45;background:#f2f6fb}
+  body {max-width:720px;margin:36px auto;padding:0 18px}
+  h1 {font-size:24px} h2 {font-size:18px;margin-top:0} p {line-height:1.7}
+  article {background:white;border:1px solid #d8e3f0;border-radius:12px;margin:16px 0;padding:17px}
+  figure {margin:12px 0 0;padding:18px;background:#eaf2ff;border-radius:8px;text-align:center}
+  .item {display:inline-block;padding:8px;border:1px solid #a9bfdd;border-radius:7px;background:white;font-size:13px}
+  .button {background:#215dcd;color:white;border-color:#215dcd;font-weight:bold}
+</style>
+<h1>macOS でインストール・初回起動</h1>
+<p>Apple シリコン搭載 Mac は <code>arm64</code>、Intel 搭載 Mac は <code>x64</code> の DMG を使用します。「この Mac について」でチップまたはプロセッサを確認できます。</p>
+<article>
+  <h2>1. アプリケーションにコピーする</h2>
+  <p>DMG を開き、「汎用学科運営支援システム」を「アプリケーション」にドラッグします。コピーしたアプリを一度開き、macOS の警告が表示された場合は閉じます。</p>
+  <figure aria-label="DMG からアプリケーションへ移動"><span class="item">汎用学科運営支援システム.app</span>　→　<span class="item">📁 アプリケーション</span></figure>
+</article>
+<article>
+  <h2>2. 初回起動を許可する</h2>
+  <p>配布元と SHA-256 を確認したうえで、「システム設定」→「プライバシーとセキュリティ」を開きます。「セキュリティ」欄でこのアプリの「このまま開く」をクリックし、確認してアプリを開きます。</p>
+  <figure aria-label="プライバシーとセキュリティでこのまま開く"><span class="item">プライバシーとセキュリティ</span>　→　<span class="item button">このまま開く</span></figure>
+</article>
+<p>本配布物は Apple の公証を受けていません。管理対象の Mac で許可ボタンが表示されない場合は、管理者に確認してください。</p>
+<p><a href="https://support.apple.com/ja-jp/102445">Apple サポートの手順</a></p>
+</html>

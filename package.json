@@ -1,0 +1,58 @@
+{
+  "name": "gakka-assist",
+  "version": "0.4.2",
+  "description": "汎用学科運営支援システム",
+  "author": "Aster-Sirius",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "main": "dist/desktop/main.cjs",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && node scripts/build.mjs",
+    "dev": "npm run build && electron .",
+    "test": "node --import tsx --test test/*.test.ts",
+    "verify:desktop": "electron . --verify",
+    "package:win": "npm run build && electron-builder --win --x64 --publish never",
+    "package:mac": "npm run build && electron-builder --mac --publish never"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "exceljs": "4.4.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.13.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "^0.27.0",
+    "lucide-react": "^0.577.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tailwindcss": "^4.2.0",
+    "@tailwindcss/vite": "^4.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "7.3.8",
+    "zustand": "^5.0.0"
+  },
+  "build": {
+    "appId": "jp.gakkaassist.desktop",
+    "productName": "汎用学科運営支援システム",
+    "directories": {"output": "release"},
+    "files": ["dist/**/*", "package.json", "!**/test/**"],
+    "extraResources": [
+      {"from": "build/icon.png", "to": "icon.png"},
+      {"from": "LICENSE", "to": "LICENSE"},
+      {"from": "docs/操作マニュアル.pdf", "to": "操作マニュアル.pdf"}
+    ],
+    "asarUnpack": ["**/*.node"],
+    "artifactName": "gakka-assist-${version}-${os}-${arch}.${ext}",
+    "win": {"target": ["nsis", "zip"], "icon": "build/icon.ico", "signExecutable": false},
+    "nsis": {"oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true, "installerLanguages": ["ja_JP", "en_US"]},
+    "mac": {"target": ["dmg"], "icon": "build/icon.icns", "identity": "-", "entitlements": "build/entitlements.mac.plist", "entitlementsInherit": "build/entitlements.mac.plist", "category": "public.app-category.education", "notarize": false,
+      "extendInfo": {"CFBundleName": "汎用学科運営支援システム"}},
+    "dmg": {"backgroundColor": "#F3F6FB"}
+  }
+}
