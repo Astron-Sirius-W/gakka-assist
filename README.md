@@ -85,6 +85,9 @@ Copyright © 2026 Aster-Sirius
 
 詳細は LICENSE ファイルをご確認ください。
 
+連絡 : https://x.com/Astron_Sirius_W
+
+
 ### キャラクターイラスト・素材について
 
 本プロジェクトのデモ資料および操作マニュアルの一部には、ZipZipPipe 氏によるキャラクターデザイン・イラストを使用しています。
@@ -102,4 +105,4 @@ Copyright © 2026 Aster-Sirius
 素敵なキャラクターデザインを公開してくださった ZipZipPipe 氏に、心より感謝申し上げます。
 
 
-連絡 : https://x.com/Astron_Sirius_W
+
