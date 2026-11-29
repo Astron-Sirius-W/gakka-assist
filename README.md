@@ -90,13 +90,12 @@ Copyright © 2026 Aster-Sirius
 
 ### キャラクターイラスト・素材について
 
-本プロジェクトのデモ資料および操作マニュアルの一部には、ZipZipPipe 氏によるキャラクターデザイン・イラストを使用しています。
+本プロジェクトのデモ資料および操作マニュアルの一部には、ZipZipPipe 氏によるキャラクターデザインを使用しています。
 
 - **原作者：** ZipZipPipe
 - **ライセンス：** [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - **使用箇所：** デモ資料・操作マニュアル・制作クレジット等
 
-キャラクター素材の著作権は、それぞれの権利者に帰属します。
 
 当該素材およびその二次創作・改変物には CC BY-NC-SA 4.0 が適用され、本ソフトウェア本体のライセンスとは区別されます。
 
