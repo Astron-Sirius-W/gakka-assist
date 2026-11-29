@@ -9,19 +9,22 @@ https://github.com/user-attachments/assets/8748c0ac-b0a5-424e-b3f0-400ed0d769f0
 学科の時間割、担当配分、研究室、会議を管理する日本語のオフラインデスクトップアプリです。
 
 # ダウンロード
-
+## win:
 ### [win ポータブル版](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-win-x64.zip)
 
 ### [win インストール版](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-win-x64.exe)
 
-
+## mac
 
 ### [mac am64](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-mac-arm64.dmg)
 
 ### [mac Intel](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-mac-x64.dmg)
 
+## 操作方法
+
 ### [操作マニュアル](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/operation-manual-ja.pdf)
 
+### [操作演習用データ](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/operation-manual-data.zip)
 
 ## 最初の操作
 
