@@ -1,8 +1,20 @@
 
 
+https://github.com/user-attachments/assets/aee0f443-fab4-41d8-a098-70fc969a0db4
+
+
+
 # 汎用学科運営支援システム
 
 学科の時間割、担当配分、研究室、会議を管理する日本語のオフラインデスクトップアプリです。
+
+# ダウンロード
+
+win ポータブル版
+win インストール版
+
+mac am64
+mac Intel
 
 ## 最初の操作
 
