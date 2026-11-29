@@ -10,11 +10,16 @@ https://github.com/user-attachments/assets/8748c0ac-b0a5-424e-b3f0-400ed0d769f0
 
 # ダウンロード
 
-win ポータブル版
-win インストール版
+### [win ポータブル版](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-win-x64.zip)
 
-mac am64
-mac Intel
+### [win インストール版](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-win-x64.exe)
+
+
+
+### [mac am64](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-mac-arm64.dmg)
+
+### [mac Intel](https://github.com/Astron-Sirius-W/gakka-assist/releases/download/v0.4.2/gakka-assist-0.4.2-mac-x64.dmg)
+
 
 ## 最初の操作
 
